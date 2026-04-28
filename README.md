@@ -20,12 +20,12 @@
 ```python
 class NicoleSaito:
     def __init__(self):
-        self.nome        = "Nicole Saito"
-        self.role        = "Estagiária · Analista de Engenharia de TI @ Itaú Unibanco"
-        self.objetivo    = "Engenheira de Software"
-        self.localidade  = "São Paulo, Brasil 🇧🇷"
-        self.interesses  = ["sistemas financeiros", "cloud", "arquitetura", "jogos", "música"]
-        self.aprendendo  = ["AWS", "Clean Architecture", "Kafka", "12 fatores", "SOLID"]
+        self.nome        = ["Nicole Saito"]
+        self.role        = ["Estagiária · Analista de Engenharia de TI @ Itaú Unibanco"]
+        self.objetivo    = ["Engenheira de Software"]
+        self.localidade  = ["São Paulo, Brasil"]
+        self.interesses  = ["sistemas financeiros", "cloud", "arquitetura", "design"]
+        self.aprendendo  = ["AWS", "Clean Architecture", "Kafka", "12 fatores", "SOLID", "Front-end"]
 
     def frase(self):
         return "Construindo sistemas tão sólidos quanto minha determinação. 🚀"
@@ -55,10 +55,8 @@ class NicoleSaito:
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-### Estudando agora 🌱
+### Estudando agora 
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-6DB33F?style=for-the-badge&logoColor=white)
 ![SOLID](https://img.shields.io/badge/SOLID-FF6B6B?style=for-the-badge&logoColor=white)
 ![12 Factor](https://img.shields.io/badge/12_Factor_App-00C7B7?style=for-the-badge&logoColor=white)
@@ -89,6 +87,7 @@ class NicoleSaito:
 - [ ] Primeiro projeto C# publicado no GitHub com README documentado
 - [ ] Projetar e documentar uma arquitetura AWS do zero (diagrama + serviços)
 - [ ] Script de automação financeira (leitura de índices como CDI/IPCA via API)
+- [ ] Primeiro projeto full-stack — front em HTML/CSS/JS + back em C#
 
 ### 📚 Estudos & cursos
 - [ ] Dominar SOLID e 12 fatores com exemplos reais de código
@@ -101,6 +100,9 @@ class NicoleSaito:
 ### 🎓 Formação acadêmica
 - [ ] Concluir graduação em Análise e Desenvolvimento de Sistemas
 - [ ] MBA em Engenharia de Software
+
+### 🎨 Design & Criatividade
+- [ ]  Primeiro projeto de design
 
 ### 🎮 Bônus
 - [ ] Primeiro jogo publicado no Godot
